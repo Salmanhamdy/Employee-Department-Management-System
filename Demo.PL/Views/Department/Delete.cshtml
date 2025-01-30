@@ -1,0 +1,25 @@
+﻿@model DepartmentViewModel
+@{
+    ViewData["Title"] = "Delete";
+}
+<h1>Are you Sure You  Want To Delete @Model.Name Department</h1>
+<div asp-validation-summary="All"></div>
+<form asp-action="Delete">
+    <div class="form-group">
+        <label asp-for="Code" class="col-form-label"></label>
+        <input asp-for="Code" class="form-control" />
+        <span class="text-danger" asp-validation-for="Code"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Name" class="col-form-label"></label>
+        <input asp-for="Name" class="form-control" />
+        <span class="text-danger" asp-validation-for="Name"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="DateofCreation" class="col-form-label"></label>
+        <input asp-for="DateofCreation" class="form-control" />
+        <span class="text-danger" asp-validation-for="DateofCreation"></span>
+    </div>
+    <input type="submit" value="Delete" class="btn btn-danger"  />
+    <a asp-action="index" class="btn btn-info">Cancel</a>
+</form>

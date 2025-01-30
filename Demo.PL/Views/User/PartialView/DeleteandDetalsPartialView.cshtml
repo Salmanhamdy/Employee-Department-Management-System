@@ -1,0 +1,29 @@
+﻿@model UserViewModel
+@* @if (Model.ImageName is not null) *@
+@* { *@
+@*     <div> *@
+@*         <img src="~/Files/Images/@Model.ImageName" class="rounded" width="100" height="100" /> *@
+@*         <input asp-for="ImageName" hidden /> *@
+@*     </div> *@
+@* } *@
+
+<div class="form-group">
+    <label asp-for="Id" class="col-form-label"></label>
+    <input asp-for="Id" readonly class="form-control" />
+</div>
+<div class="form-group">
+    <label asp-for="Fname" class="col-form-label"></label>
+    <input asp-for="Fname" readonly class="form-control" />
+</div>
+<div class="form-group">
+    <label asp-for="Lname" class="col-form-label"></label>
+    <input asp-for="Lname" readonly class="form-control" />
+</div>
+<div class="form-group">
+    <label asp-for="Email" class="col-form-label"></label>
+    <input asp-for="Email" readonly class="form-control" />
+</div>
+<div class="form-group">
+    <label asp-for="PhoneNumber" class="col-form-label"></label>
+    <input asp-for="PhoneNumber" readonly class="form-control" />
+</div>

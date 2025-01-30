@@ -1,0 +1,18 @@
+﻿@model EmployeeViewModel
+@{
+	ViewData["Title"] = "Delete";
+}
+
+<h1>Are you Sure You  Want To Delete @Model.Name Employee</h1>
+<br>
+<div asp-validation-summary="All"></div>
+<form asp-action="Delete">
+	<partial name="PartialView/DeleteandDetalsPartialView"></partial>
+	<input type="submit" value="Delete" class="btn btn-danger" />
+    <a asp-action="index" class="btn btn-info">Cancel</a>
+</form>
+@* 
+<a class="btn btn-danger" asp-action="Delete" asp-route-id="@Model.id">Delete</a>
+<a asp-action="index" class="btn btn-light">Cancel</a> *@
+
+         

@@ -1,0 +1,15 @@
+﻿@model EmployeeViewModel
+@{
+	ViewData["Title"] = "Create";
+}
+<h1>Add new Employee</h1>
+<form asp-action="Create" enctype="multipart/form-data">
+
+	<partial name="PartialView/CreateAndEditPartialView"></partial>
+	<input type="submit" value="submit" class="btn btn-primary" />
+	<a asp-action="index" class="btn btn-light">Back to List</a>
+</form>
+@section cliectsidevaild
+{
+	<partial name="_ValidationScriptsPartial">
+}

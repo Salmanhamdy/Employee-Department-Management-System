@@ -1,0 +1,13 @@
+﻿@model DepartmentViewModel
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit @Model.Name Department</h1>
+<div asp-validation-summary="All"></div>
+<form asp-action="Edit">
+    <partial name="PartialView/CreateAndEditPartialView">
+    <input type="submit" value="Save" class="btn btn-primary" />
+    <a asp-action="index" class="btn btn-light">Back To List</a>
+</form>
+

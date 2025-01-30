@@ -1,0 +1,50 @@
+﻿@model EmployeeViewModel
+@{
+	var departments = new SelectList(@ViewBag.Departments, "Id", "Name");
+}
+<input asp-for="ImageName" hidden />
+<div class="form-group">
+	<label asp-for="Name" class="col-form-label"></label>
+	<input asp-for="Name" class="form-control" />
+	<span class="text-danger" asp-validation-for="Name"></span>
+</div>
+<div class="form-group">
+	<label asp-for="Image" class="col-form-label"></label>
+	<input asp-for="Image" class="form-control" />
+</div>
+<div class="form-group">
+	<label asp-for="Age" class="col-form-label"></label>
+	<input asp-for="Age" class="form-control" />
+	<span class="text-danger" asp-validation-for="Age"></span>
+</div>
+<div class="form-group">
+	<label asp-for="Address" class="col-form-label"></label>
+	<input asp-for="Address" class="form-control" />
+	<span class="text-danger" asp-validation-for="Address"></span>
+</div>
+<div class="form-group">
+	<label asp-for="Salary" class="col-form-label"></label>
+	<input asp-for="Salary" class="form-control" />
+	<span class="text-danger" asp-validation-for="Salary"></span>
+</div>
+<div class="form-group">
+	<label asp-for="Department" class="col-form-label"></label>
+	<select class="form-control" asp-items="@departments" asp-for="DepartmentId">
+		<option value="@null">------Select Department </option>
+    </select>
+</div>
+<div class="form-group">
+	<label asp-for="Email" class="col-form-label"></label>
+	<input asp-for="Email" class="form-control" />
+	<span class="text-danger" asp-validation-for="Email"></span>
+</div>
+<div class="form-group">
+	<label asp-for="PhoneNumber" class="col-form-label"></label>
+	<input asp-for="PhoneNumber" class="form-control" />
+	<span class="text-danger" asp-validation-for="PhoneNumber"></span>
+</div>
+<div class="form-group">
+	<label asp-for="IsActive" class="col-form-label"></label>
+	<input asp-for="IsActive" class="form-switch" />
+	<span class="text-danger" asp-validation-for="IsActive"></span>
+</div>
